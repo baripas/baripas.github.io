@@ -1,7 +1,5 @@
 # Baripas Studio — robots.txt
-# Search engines and AI assistants are welcome. Cube Pattern is a public
-# product page; being quoted/cited by AI search (ChatGPT, Claude, Kimi,
-# Perplexity, Google AI) is desired.
+# Search engines and AI assistants are welcome.
 
 User-agent: *
 Allow: /
@@ -55,9 +53,9 @@ User-agent: Google-InspectionTool
 Allow: /
 User-agent: Google-CloudVertexBot
 Allow: /
-
 User-agent: Google-Extended
 Allow: /
+
 User-agent: Applebot-Extended
 Allow: /
 User-agent: CCBot
@@ -66,5 +64,5 @@ User-agent: Bytespider
 Allow: /
 
 Sitemap: https://baripas.github.io/sitemap.xml
-Host: https://baripas.github.io
+Sitemap: https://baripas.github.io/sitemap-core.xml
 Sitemap: https://baripas.github.io/sitemap.txt

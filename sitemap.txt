@@ -7,18 +7,6 @@ https://baripas.github.io/cube-pattern-fr.html
 https://baripas.github.io/cube-pattern-pt.html
 https://baripas.github.io/how-to-play.html
 https://baripas.github.io/how-to-play-tr.html
-https://baripas.github.io/changelog.html
-https://baripas.github.io/support.html
-https://baripas.github.io/support-tr.html
-https://baripas.github.io/privacy/
-https://baripas.github.io/terms/
-https://baripas.github.io/privacy-policy.html
-https://baripas.github.io/privacy-policy-tr.html
-https://baripas.github.io/terms.html
-https://baripas.github.io/terms-tr.html
-https://baripas.github.io/account-deletion/
-https://baripas.github.io/about.html
-https://baripas.github.io/about-tr.html
 https://baripas.github.io/spatial-memory.html
 https://baripas.github.io/spatial-memory-tr.html
 https://baripas.github.io/faq.html
@@ -27,4 +15,6 @@ https://baripas.github.io/troubleshooting.html
 https://baripas.github.io/troubleshooting-tr.html
 https://baripas.github.io/compare.html
 https://baripas.github.io/compare-tr.html
+https://baripas.github.io/about.html
+https://baripas.github.io/about-tr.html
 https://baripas.github.io/press.html

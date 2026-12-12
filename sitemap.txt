@@ -1,4 +1,10 @@
 https://baripas.github.io/
+https://baripas.github.io/games.html
+https://baripas.github.io/oyunlar.html
+https://baripas.github.io/swipe-clone.html
+https://baripas.github.io/swipe-clone-tr.html
+https://baripas.github.io/angle-dare.html
+https://baripas.github.io/angle-dare-tr.html
 https://baripas.github.io/cube-pattern.html
 https://baripas.github.io/cube-pattern-tr.html
 https://baripas.github.io/cube-pattern-de.html

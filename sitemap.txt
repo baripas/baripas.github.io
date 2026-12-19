@@ -1,4 +1,8 @@
 https://baripas.github.io/
+https://baripas.github.io/masal-dostlari-tr.html
+https://baripas.github.io/masal-dostlari.html
+https://baripas.github.io/cocuk-masal-rehberi-tr.html
+https://baripas.github.io/masal-dostlari-gizlilik-tr.html
 https://baripas.github.io/games.html
 https://baripas.github.io/oyunlar.html
 https://baripas.github.io/swipe-clone.html
